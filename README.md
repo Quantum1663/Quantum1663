@@ -1,18 +1,27 @@
-## Hi, I'm Sami 👋
-**AI/ML & Python Developer** based in Bhiwandi, Mumbai
+## Hi, I'm Sami Ansari 👋
 
-B.E. in Computer Science & Engineering (AI & ML), 2026 · IEEE-published (InCoWoCo 2025) · Currently learning Java & Spring Boot
+**AI/ML & Python Developer** · Mumbai, India · Open to Software Developer, Python/Backend and AI/ML Engineer roles (fresher, immediate joiner)
+
+B.E. in Computer Science & Engineering (AI & ML), 2026 · IEEE-published · Currently learning Java & Spring Boot
 
 ### Featured projects
-- **[FactShield AI](https://github.com/Quantum1663/Factshield_ai)**: fact-checking and propaganda detection for text, images and video using XLM-RoBERTa, FAISS retrieval (RAG), LLaMA 3.3 reasoning and Captum explainability (FastAPI)
-- **[SHIELD](https://github.com/Quantum1663/SHIELD)**: women's safety and emergency response app with emergency alerts, trusted-contact circles and live travel monitoring (Flutter, Riverpod, SQLite)
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[FactShield AI](https://github.com/Quantum1663/Factshield_ai)** | Fact-checking and propaganda detection for text, images and video, with explainable results | XLM-RoBERTa, FAISS (RAG), LLaMA 3.3, Captum, FastAPI |
+| **[Project Management Platform](https://github.com/Quantum1663/arth-project-management-platform)** | Jira-style app with role-based access, JWT auth, live WebSocket updates and audit log | FastAPI, React, PostgreSQL, Redis, Docker, CI |
+| **[SHIELD](https://github.com/Quantum1663/SHIELD)** | Women's safety app with emergency alerts, trusted-contact circles and live travel monitoring | Flutter, Riverpod, SQLite |
 
 ### Publications
-- MediDT: Digital Twin Based Predictive Analytics for Personalized Patient Recovery, IEEE InCoWoCo 2025
-- AI-Multilingual Misinformation & Hate Speech Detection News App, SmartSSD International Conference 2025
+- **MediDT:** Digital Twin Based Predictive Analytics for Personalized Patient Recovery, IEEE InCoWoCo 2025
+- **AI-Multilingual Misinformation & Hate Speech Detection News App**, SmartSSD International Conference 2025
 
-### Tech
-Python · FastAPI · PyTorch · NLP · Computer Vision · RAG · Flutter/Dart · SQL · Git
+### Tech stack
+- **Languages:** Python · JavaScript/TypeScript · SQL · Dart · Java (learning)
+- **Backend:** FastAPI · REST APIs · PostgreSQL · Redis · Supabase
+- **AI/ML:** PyTorch · Transformers · NLP · Computer Vision · RAG · FAISS
+- **Frontend & mobile:** React · Flutter · HTML/CSS
+- **Tools:** Git · Docker · GitHub Actions · Linux
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/sami-ansari-31317b317/)
